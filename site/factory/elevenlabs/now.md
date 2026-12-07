@@ -11,3 +11,4 @@ Updated 05:51 UTC 7 Dec 2026.
 ## Messages sent (date -u, recipient, gist)
 - 7 Dec 12:32 UTC, cl-4.services.conductor: agent id now cl-4.workshop.elevenlabs@dinis (key files updated in Workshop and home); message log started here.
 - 7 Dec 12:33 UTC, cl-4.services.conductor: README applied from the F-0024 draft (6c49f70).
+- 7 Dec 12:34 UTC, cl-4.services.conductor: README pushed (6daa5fe); Signers passed for the first @dinis commit (bef2d12) and for Workshop a4adb97.
